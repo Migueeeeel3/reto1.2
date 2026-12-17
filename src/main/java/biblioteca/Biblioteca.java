@@ -14,6 +14,7 @@ public class Biblioteca {
         Libro libro = new Libro(siguienteId, validar(titulo), validar(autor), null);
         libros.put(siguienteId++, libro);
         System.out.println(libro);
+        System.out.println("Estoy muy cansado jefe");
         return libro;
     }
 
