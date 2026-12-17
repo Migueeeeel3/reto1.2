@@ -49,6 +49,7 @@ public class Main {
                 } catch (IllegalArgumentException ex) {
                     System.out.println("Entrada no válida: " + ex.getMessage());
                 } catch (java.util.NoSuchElementException ex) {
+                    System.out.println("Real madrid");
                     return;
                 }
             }
