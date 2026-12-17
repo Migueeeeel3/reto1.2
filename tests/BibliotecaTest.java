@@ -16,6 +16,7 @@ public class BibliotecaTest {
         }
 
         public int id() {
+            System.out.println("Me encanta git :|");
             return id;
         }
 
