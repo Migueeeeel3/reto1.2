@@ -13,6 +13,7 @@ public class Biblioteca {
     public Libro agregar(String titulo, String autor) {
         Libro libro = new Libro(siguienteId, validar(titulo), validar(autor), null);
         libros.put(siguienteId++, libro);
+        System.out.println(libro);
         return libro;
     }
 
