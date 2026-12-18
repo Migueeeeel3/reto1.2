@@ -44,11 +44,12 @@ public class Main {
                             System.out.println(biblioteca.eliminar(id) ? "Libro eliminado." : "Libro inexistente o prestado.");
                         }
                         case "0" -> { System.out.println("Hasta pronto."); return; }
-                        default -> System.out.println("Opción no válida.");
+                        default -> System.out.println("Opción rechazada.");
                     }
                 } catch (IllegalArgumentException ex) {
                     System.out.println("Entrada no válida: " + ex.getMessage());
                 } catch (java.util.NoSuchElementException ex) {
+                    System.out.println("Real madrid");
                     return;
                 }
             }
