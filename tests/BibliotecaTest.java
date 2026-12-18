@@ -16,6 +16,8 @@ public class BibliotecaTest {
         }
 
         public int id() {
+            System.out.println("Me encanta git :|");
+            System.out.println("Me gusta pero hasta que lo pillo pasa un año bisiesto :)");
             return id;
         }
 
