@@ -51,6 +51,7 @@ public class Main {
                 } catch (java.util.NoSuchElementException ex) {
                     System.out.println("Real madrid");
                     System.out.println("Real Avila");
+                    System.out.println("Copa del REY");
                     return;
                 }
             }
